@@ -2,6 +2,7 @@ export type FileType = 'root' | 'folder' | 'episode' | 'note' | 'asset';
 
 export interface BaseFileItem {
   id: string;
+  projectId: string;
   parentId: string | null;
   name: string;
   type: FileType;

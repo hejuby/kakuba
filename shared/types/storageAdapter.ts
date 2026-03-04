@@ -4,11 +4,14 @@ import { FileItem } from './fileItem';
 export interface StorageAdapter {
   init(): Promise<void>;
 
-  loadProjectMeta(): Promise<ProjectMeta>;
-  saveProjectMeta(meta: ProjectMeta): Promise<void>;
+  getProject(id: string): Promise<ProjectMeta | null>;
+  getAllProjects(): Promise<ProjectMeta[]>;
+  createProject(meta: ProjectMeta): Promise<void>;
+  updateProject(id: string, updates: Partial<ProjectMeta>): Promise<void>;
+  deleteProject(id: string): Promise<void>;
 
   getItem(id: string): Promise<FileItem | null>;
-  getAllItems(): Promise<FileItem[]>;
+  getAllItems(projectId: string): Promise<FileItem[]>;
   createItem(item: FileItem): Promise<void>;
   updateItem(id: string, updates: Partial<FileItem>): Promise<void>;
   deleteItem(id: string): Promise<void>;
