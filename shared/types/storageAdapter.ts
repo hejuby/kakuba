@@ -12,6 +12,7 @@ export interface StorageAdapter {
 
   getItem(id: string): Promise<FileItem | null>;
   getAllItems(projectId: string): Promise<FileItem[]>;
+  getAllNotes(projectId: string): Promise<FileItem[]>;
   createItem(item: FileItem): Promise<void>;
   updateItem(id: string, updates: Partial<FileItem>): Promise<void>;
   deleteItem(id: string): Promise<void>;
