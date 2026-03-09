@@ -27,7 +27,7 @@ export interface AppConfig {
 
   recentProjects: RecentProject[];
 
-  apperance: AppearanceConfig;
+  appearance: AppearanceConfig;
 
   uiState: {
     isSidebarOpen: boolean;
