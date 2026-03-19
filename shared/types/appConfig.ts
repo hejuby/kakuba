@@ -6,7 +6,7 @@ export interface RecentProject {
 }
 
 export interface AppearanceConfig {
-  mode: 'light' | 'dark' | 'system';
+  mode: 'light' | 'dark' | 'custom';
 
   editor: {
     fontFamily: string;
